@@ -36,3 +36,7 @@ assets/js/sensor.js   sensor-page interactives
 - Test-tube outcomes, the membrane particle model, the current vs. glucose model and the lag model are **simplified for teaching**. They show the right trends, but their numbers are illustrative.
 - Device specifications (wear time, intervals) change often. Check current manufacturer labelling before teaching specific numbers.
 - Each page lists its references at the bottom. Superscript citations link to them.
+
+## License
+
+These resources are shared under the following Creative Commons License: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
